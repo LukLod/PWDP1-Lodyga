@@ -41,8 +41,8 @@ double kwadrasin(double x){
 int main(){
 
 
-    std::cout<<trapez(linear, 0,1,10)<<"\n"<<trapez(square, 0,1,10)<<"\n"<<trapez(cubic, 0,1,10)<<"\n"<<std::pow(3.1415, -1)*trapez(kwadrasin, 0,3.1415,10)<<"\n\n";
-    std::cout<<trapez(linear, 0,1,20)<<"\n"<<trapez(square, 0,1,20)<<"\n"<<trapez(cubic, 0,1,20)<<"\n"<<std::pow(3.1415, -1)*trapez(kwadrasin, 0,3.1415,20)<<"\n\n";
-    std::cout<<trapez(linear, 0,1,30)<<"\n"<<trapez(square, 0,1,30)<<"\n"<<trapez(cubic, 0,1,30)<<"\n"<<std::pow(3.1415, -1)*trapez(kwadrasin, 0,3.1415,30)<<"\n\n";
+    std::cout<<trapez(linear, 0,1,10)<<"\n"<<trapez(square, 0,1,10)<<"\n"<<trapez(cubic, 0,1,10)<<"\n"<<std::pow(M_PI, -1)*trapez(kwadrasin, 0,M_PI,10)<<"\n\n";
+    std::cout<<trapez(linear, 0,1,20)<<"\n"<<trapez(square, 0,1,20)<<"\n"<<trapez(cubic, 0,1,20)<<"\n"<<std::pow(M_PI, -1)*trapez(kwadrasin, 0,M_PI,20)<<"\n\n";
+    std::cout<<trapez(linear, 0,1,30)<<"\n"<<trapez(square, 0,1,30)<<"\n"<<trapez(cubic, 0,1,30)<<"\n"<<std::pow(M_PI, -1)*trapez(kwadrasin, 0,M_PI,30)<<"\n\n";
     return 0;
 }
